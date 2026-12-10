@@ -3,15 +3,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shorts Operations</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f6f8fb;color:#17223a;font:16px system-ui,sans-serif}
-main{max-width:680px;margin:auto;padding:24px 16px 48px}h1{font-size:30px;margin:0 0 8px}
-p,time{color:#54627a}header p{margin:0 0 22px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.stats div,section{background:white;border:1px solid #dae1eb;border-radius:14px;padding:16px}
-.stats strong{display:block;font-size:30px;margin-top:4px}section{margin-top:14px}
-h2{font-size:19px;margin:0 0 8px}ul{padding:0;margin:0;list-style:none}
-li{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #e6eaf0}
-a{display:block;padding:13px 0;color:#174ea6}small{color:#54627a}li small{text-align:right;flex:0 0 125px}
-</style><main><header><h1>Shorts Operations</h1><p>Public releases · Snapshot Dec 10, 01:12 PM Pacific</p></header>
-<div class="stats"><div>Public today<strong>7</strong></div><div>Total public<strong>8</strong></div></div>
-<section><h2>Cumulative views</h2><strong>2,315</strong><p>Latest recorded YouTube counts for 8/8 public Shorts.</p></section>
-<section><h2>Cut to the Take</h2><small>2,177 views across 4/4 Shorts</small><ul><li><a href="https://www.youtube.com/shorts/VohqVjZmyAo">When fetching water costs girls an education</a><small>0 views · Dec 10, 12:37 PM PT</small></li><li><a href="https://www.youtube.com/shorts/S5N0Q4fYUZ8">The AI demo Brin shrugged off</a><small>189 views · Dec 10, 12:37 PM PT</small></li><li><a href="https://www.youtube.com/shorts/Ow66USAEXLQ">A beer search. Five emails.</a><small>170 views · Dec 10, 12:37 PM PT</small></li><li><a href="https://www.youtube.com/shorts/hYhGdwhqZmk">24 applied. 23 got in.</a><small>1,818 views · Dec 10, 12:37 PM PT</small></li></ul></section><section><h2>One More Square</h2><small>79 views across 2/2 Shorts</small><ul><li><a href="https://www.youtube.com/shorts/tbTREFpyQj0">Promote to what?</a><small>0 views · Dec 10, 12:37 PM PT</small></li><li><a href="https://www.youtube.com/shorts/W8ZpyGQev0s">Why is the knight stuck?</a><small>79 views · Dec 10, 12:37 PM PT</small></li></ul></section><section><h2>The Rulebook Replay</h2><small>59 views across 2/2 Shorts</small><ul><li><a href="https://www.youtube.com/shorts/-fvnb8tXJo0">Dropped ball. Batter out.</a><small>0 views · Dec 10, 12:37 PM PT</small></li><li><a href="https://www.youtube.com/shorts/Vbh9Ru1g8tg">Strike three. He runs.</a><small>59 views · Dec 10, 12:37 PM PT</small></li></ul></section></main></html>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f8fb;color:#17223a;font:16px/1.45 system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:26px 14px 48px}
+header{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.brand{display:grid;place-items:center;width:42px;height:42px;flex:none;border-radius:12px;background:#ffe9ac;color:#704700}
+h1{font-size:clamp(23px,6vw,32px);line-height:1.12;margin:0 0 4px}
+p,small{color:#4d5e77}header p{margin:0;font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.stats div,section{background:white;border:1px solid #dbe3ee;border-radius:15px;padding:13px}
+.stats .primary{grid-column:1/-1;background:#eef5ff;border-color:#d4e4fa}
+.stats strong{display:block;font-size:clamp(23px,6vw,32px);line-height:1.15;margin:4px 0;font-variant-numeric:tabular-nums}
+.stats .primary strong{font-size:clamp(32px,8vw,44px);color:#164e9b}
+section{margin-top:14px}h2{font-size:19px;margin:0 0 2px}
+ul{padding:0;margin:10px 0 0;list-style:none}li{border-top:1px solid #e6eaf0}
+a{display:grid;grid-template-columns:40px minmax(0,1fr) auto;align-items:center;gap:8px;padding:10px 0;color:inherit;text-decoration:none}
+a:hover b,a:focus-visible b{text-decoration:underline}a:focus-visible{outline:2px solid #174ea6;outline-offset:2px}
+img{display:block;width:40px;height:54px;object-fit:cover;border-radius:7px;background:#e1e9f5}
+.video-title{min-width:0;overflow-wrap:anywhere;font-size:14px}.video-title small{font-size:11px}
+.video-title small,.views small{display:block;margin-top:3px}
+.views{text-align:right;color:#174ea6;font-variant-numeric:tabular-nums}.views strong{font-size:15px}.views small{font-size:11px}
+@media(min-width:540px){main{padding-inline:22px}.stats{grid-template-columns:2fr 1fr 1fr}.stats .primary{grid-column:auto}a{grid-template-columns:50px minmax(0,1fr) auto;gap:13px}img{width:50px;height:64px}}
+</style><main><header><span class="brand" aria-hidden="true">▶</span><div><h1>Shorts Operations</h1><p>Updated Dec 10, 01:14 PM Pacific</p></div></header>
+<div class="stats" aria-label="Publishing totals">
+<div class="primary">Cumulative views<strong>2,315</strong><small>8/8 public Shorts measured</small></div>
+<div>Public today<strong>7</strong><small>Pacific time</small></div><div>Total public<strong>8</strong></div></div>
+<section><h2>Cut to the Take</h2><small>2,177 views across 4/4 Shorts</small><ul><li><a href="https://www.youtube.com/shorts/VohqVjZmyAo"><img src="https://i.ytimg.com/vi/VohqVjZmyAo/mqdefault.jpg" alt="" width="48" height="64" loading="lazy"><span class="video-title"><b>When fetching water costs girls an education</b><small>Published Dec 10 · Checked Dec 10, 12:37 PM PT</small></span><span class="views"><strong>0</strong><small>views</small></span></a></li><li><a href="https://www.youtube.com/shorts/S5N0Q4fYUZ8"><img src="https://i.ytimg.com/vi/S5N0Q4fYUZ8/mqdefault.jpg" alt="" width="48" height="64" loading="lazy"><span class="video-title"><b>The AI demo Brin shrugged off</b><small>Published Dec 10 · Checked Dec 10, 12:37 PM PT</small></span><span class="views"><strong>189</strong><small>views</small></span></a></li><li><a href="https://www.youtube.com/shorts/Ow66USAEXLQ"><img src="https://i.ytimg.com/vi/Ow66USAEXLQ/mqdefault.jpg" alt="" width="48" height="64" loading="lazy"><span class="video-title"><b>A beer search. Five emails.</b><small>Published Dec 10 · Checked Dec 10, 12:37 PM PT</small></span><span class="views"><strong>170</strong><small>views</small></span></a></li><li><a href="https://www.youtube.com/shorts/hYhGdwhqZmk"><img src="https://i.ytimg.com/vi/hYhGdwhqZmk/mqdefault.jpg" alt="" width="48" height="64" loading="lazy"><span class="video-title"><b>24 applied. 23 got in.</b><small>Published Dec 09 · Checked Dec 10, 12:37 PM PT</small></span><span class="views"><strong>1,818</strong><small>views</small></span></a></li></ul></section><section><h2>One More Square</h2><small>79 views across 2/2 Shorts</small><ul><li><a href="https://www.youtube.com/shorts/tbTREFpyQj0"><img src="https://i.ytimg.com/vi/tbTREFpyQj0/mqdefault.jpg" alt="" width="48" height="64" loading="lazy"><span class="video-title"><b>Promote to what?</b><small>Published Dec 10 · Checked Dec 10, 12:37 PM PT</small></span><span class="views"><strong>0</strong><small>views</small></span></a></li><li><a href="https://www.youtube.com/shorts/W8ZpyGQev0s"><img src="https://i.ytimg.com/vi/W8ZpyGQev0s/mqdefault.jpg" alt="" width="48" height="64" loading="lazy"><span class="video-title"><b>Why is the knight stuck?</b><small>Published Dec 10 · Checked Dec 10, 12:37 PM PT</small></span><span class="views"><strong>79</strong><small>views</small></span></a></li></ul></section><section><h2>The Rulebook Replay</h2><small>59 views across 2/2 Shorts</small><ul><li><a href="https://www.youtube.com/shorts/-fvnb8tXJo0"><img src="https://i.ytimg.com/vi/-fvnb8tXJo0/mqdefault.jpg" alt="" width="48" height="64" loading="lazy"><span class="video-title"><b>Dropped ball. Batter out.</b><small>Published Dec 10 · Checked Dec 10, 12:37 PM PT</small></span><span class="views"><strong>0</strong><small>views</small></span></a></li><li><a href="https://www.youtube.com/shorts/Vbh9Ru1g8tg"><img src="https://i.ytimg.com/vi/Vbh9Ru1g8tg/mqdefault.jpg" alt="" width="48" height="64" loading="lazy"><span class="video-title"><b>Strike three. He runs.</b><small>Published Dec 10 · Checked Dec 10, 12:37 PM PT</small></span><span class="views"><strong>59</strong><small>views</small></span></a></li></ul></section></main></html>
